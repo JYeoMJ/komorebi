@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#dba76a">
+<title>Komorebi &#x2002;·&#x2002; 木漏れ日</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ba3d23' rx='17'/%3E%3Cpath fill='%23fff5ce' d='M32 56l-2-16-16 5 4-7L4 29l12-2-5-13 15 10L32 5l6 19 15-10-5 13 12 2-14 9 4 7-16-5v16z'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{padding:0;margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none;touch-action:none;background:#fee2ad}
+body{font-family:ui-rounded,system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%;outline:0;touch-action:none}
+#veil{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,#fff5d8,#f3bd88);transition:opacity 1.05s ease-out;z-index:3;color:#913c22}
+#veil svg{width:56px;animation:fall 2.6s infinite ease-in-out}
+@keyframes fall{0%,100%{transform:translate(-7px,-5px)rotate(-20deg)}50%{transform:translate(7px,10px)rotate(26deg)}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Komorebi, a miniature world. Walk with WASD or arrows. Drag to orbit, scroll to zoom, 1 to 4 for seasons, Space to interact."></canvas>
+<div id="veil"><svg viewBox="0 0 64 64"><path fill="#c64620" d="M32 56l-2-16-16 5 4-7L4 29l12-2-5-13 15 10L32 5l6 19 15-10-5 13 12 2-14 9 4 7-16-5v16z"/></svg></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

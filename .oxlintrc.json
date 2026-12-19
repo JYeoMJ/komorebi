@@ -1,0 +1,7 @@
+{
+  "env": { "browser": true, "es2025": true },
+  "overrides": [
+    { "files": ["tools/**", "tests/**"], "env": { "node": true, "browser": true, "es2025": true } }
+  ],
+  "rules": { "no-undef": "error", "no-unused-vars": "warn" }
+}
